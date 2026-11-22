@@ -32,7 +32,7 @@ public class SmallestStringInSentence {
         }
 
         // Output result
-        System.out.println("Smallest word: " + smallest);
+        System.out.println("Smallest word in the sentence: " + smallest);
         System.out.println("Length: " + smallest.length());
 
         sc.close();
