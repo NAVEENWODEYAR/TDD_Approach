@@ -17,10 +17,10 @@ public class ColdCoughPredictor {
         System.out.print("Do you have sneezing? (yes/no): ");
         String sneezing = scanner.nextLine().trim().toLowerCase();
 
-        System.out.print("Do you have a runny nose? (yes/no): ");
+        System.out.print("Do you have a runny nose? (Yes/No): ");
         String runnyNose = scanner.nextLine().trim().toLowerCase();
 
-        System.out.print("Do you have a sore throat? (yes/no): ");
+        System.out.print("Do you have a sore throat? (Yes/No): ");
         String soreThroat = scanner.nextLine().trim().toLowerCase();
 
         System.out.print("Do you have a cough? (yes/no): ");
