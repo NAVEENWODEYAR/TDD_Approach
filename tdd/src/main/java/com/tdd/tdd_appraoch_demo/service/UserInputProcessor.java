@@ -37,6 +37,7 @@ public class UserInputProcessor {
 
     // Main method to run both inputs
     public static void main(String[] args) throws IOException {
+System.out.println("Scanner demo program");
         UserInputProcessor processor = new UserInputProcessor();
         processor.readWithScanner();
         processor.readWithBufferedReader();
